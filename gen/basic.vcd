@@ -1,0 +1,115 @@
+$date
+	Tue Jul 28 19:56:26 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module basic_tb $end
+$var wire 16 ! out [15:0] $end
+$var reg 128 " opts [127:0] $end
+$var reg 3 # sel [2:0] $end
+$scope module mux $end
+$var wire 128 $ in [127:0] $end
+$var wire 3 % sel [2:0] $end
+$var wire 16 & y2 [15:0] $end
+$var wire 16 ' y1 [15:0] $end
+$var wire 16 ( y [15:0] $end
+$var parameter 32 ) WIDTH $end
+$scope module mux1 $end
+$var wire 64 * in [63:0] $end
+$var wire 2 + sel [1:0] $end
+$var wire 16 , y2 [15:0] $end
+$var wire 16 - y1 [15:0] $end
+$var wire 16 . y [15:0] $end
+$var parameter 32 / WIDTH $end
+$scope module mux1 $end
+$var wire 16 0 a [15:0] $end
+$var wire 16 1 b [15:0] $end
+$var wire 1 2 sel $end
+$var wire 16 3 y [15:0] $end
+$var parameter 32 4 WIDTH $end
+$upscope $end
+$scope module mux2 $end
+$var wire 16 5 a [15:0] $end
+$var wire 16 6 b [15:0] $end
+$var wire 1 7 sel $end
+$var wire 16 8 y [15:0] $end
+$var parameter 32 9 WIDTH $end
+$upscope $end
+$upscope $end
+$scope module mux2 $end
+$var wire 64 : in [63:0] $end
+$var wire 2 ; sel [1:0] $end
+$var wire 16 < y2 [15:0] $end
+$var wire 16 = y1 [15:0] $end
+$var wire 16 > y [15:0] $end
+$var parameter 32 ? WIDTH $end
+$scope module mux1 $end
+$var wire 16 @ a [15:0] $end
+$var wire 16 A b [15:0] $end
+$var wire 1 B sel $end
+$var wire 16 C y [15:0] $end
+$var parameter 32 D WIDTH $end
+$upscope $end
+$scope module mux2 $end
+$var wire 16 E a [15:0] $end
+$var wire 16 F b [15:0] $end
+$var wire 1 G sel $end
+$var wire 16 H y [15:0] $end
+$var parameter 32 I WIDTH $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b10000 I
+b10000 D
+b10000 ?
+b10000 9
+b10000 4
+b10000 /
+b10000 )
+$end
+#0
+$dumpvars
+b0 H
+0G
+b10100 F
+b0 E
+b1100100 C
+0B
+b1001101 A
+b1100100 @
+b0 >
+b1100100 =
+b0 <
+b10 ;
+b10100000000000000000000000000010011010000000001100100 :
+b1011001 8
+07
+b10 6
+b1011001 5
+b1011 3
+02
+b100101 1
+b1011 0
+b1011001 .
+b1011 -
+b1011001 ,
+b10 +
+b10000000000101100100000000001001010000000000001011 *
+b1011001 (
+b1011001 '
+b0 &
+b10 %
+b101000000000000000000000000000100110100000000011001000000000000000010000000000101100100000000001001010000000000001011 $
+b10 #
+b101000000000000000000000000000100110100000000011001000000000000000010000000000101100100000000001001010000000000001011 "
+b1011001 !
+$end
+#20

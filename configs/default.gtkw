@@ -1,0 +1,23 @@
+[*]
+[*] GTKWave Analyzer v3.3.126 (w)1999-2026 BSI
+[*] Wed Jul 29 01:56:22 2026
+[*]
+[dumpfile] "/mnt/c/repos/rust-bucket/gen/basic.vcd"
+[dumpfile_mtime] "Wed Jul 29 01:55:37 2026"
+[dumpfile_size] 2334
+[savefile] "/mnt/c/repos/rust-bucket/configs/default.gtkw"
+[timestart] 1
+[size] 1102 692
+[pos] -1 -1
+*-0.714586 1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 297
+[signals_width] 204
+[sst_expanded] 1
+[sst_vpaned_height] 189
+@22
+basic_tb.opts[127:0]
+basic_tb.out[15:0]
+@29
+basic_tb.sel[2:0]
+[pattern_trace] 1
+[pattern_trace] 0
