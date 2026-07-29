@@ -17,6 +17,6 @@ dirs:
 	mkdir -p ./gen
 
 clean:
-	rm ./output/** ./gen/**
+	rm -rf ./output/ ./gen/
 
 .PHONY: clean dirs
